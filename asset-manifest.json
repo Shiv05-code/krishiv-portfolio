@@ -1,0 +1,17 @@
+{
+  "files": {
+    "main.css": "/krishiv-portfolio/static/css/main.cf13bc9d.css",
+    "main.js": "/krishiv-portfolio/static/js/main.0de98159.js",
+    "static/js/453.b7e731bb.chunk.js": "/krishiv-portfolio/static/js/453.b7e731bb.chunk.js",
+    "static/media/Krishiv_Kanda_Resume_2026.jpg": "/krishiv-portfolio/static/media/Krishiv_Kanda_Resume_2026.dbb42ed10a28621e6d0b.jpg",
+    "static/media/Me.jpg": "/krishiv-portfolio/static/media/Me.85eaa51aecbcf41c4775.jpg",
+    "index.html": "/krishiv-portfolio/index.html",
+    "main.cf13bc9d.css.map": "/krishiv-portfolio/static/css/main.cf13bc9d.css.map",
+    "main.0de98159.js.map": "/krishiv-portfolio/static/js/main.0de98159.js.map",
+    "453.b7e731bb.chunk.js.map": "/krishiv-portfolio/static/js/453.b7e731bb.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.cf13bc9d.css",
+    "static/js/main.0de98159.js"
+  ]
+}
