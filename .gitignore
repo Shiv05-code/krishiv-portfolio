@@ -11,13 +11,6 @@
 # production
 /build
 
-# generated site files from the original project
-/asset-manifest.json
-/index.html
-/manifest.json
-/robots.txt
-/static/
-
 # misc
 .DS_Store
 .env.local
